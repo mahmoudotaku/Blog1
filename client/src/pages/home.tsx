@@ -81,11 +81,11 @@ export default function Home() {
                 <div className="flex-1">
                   <div className="flex items-center gap-6 mb-4">
                     {/* Profile Image */}
-                    <div className="w-20 h-20 rounded-full overflow-hidden ring-2 ring-gray-600">
+                    <div className="w-20 h-20 rounded-full overflow-hidden ring-2 ring-gray-600 flex-shrink-0">
                       <img 
                         src={profileImg}
                         alt="mahmoudotaku24 Profile" 
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-cover rounded-full"
                         data-testid="img-profile"
                       />
                     </div>
