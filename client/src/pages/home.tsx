@@ -23,18 +23,11 @@ export default function Home() {
       label: "LinkedIn Profile"
     },
     {
-      name: "Discord", 
-      url: "https://discord.com/users/mahmoudotaku24",
-      icon: SiDiscord,
-      color: "bg-purple-500",
-      label: "Discord"
-    },
-    {
-      name: "YouTube",
-      url: "https://youtube.com/@mahmoudotaku24", 
-      icon: SiYoutube,
-      color: "bg-red-500",
-      label: "YouTube Channel"
+      name: "GitHub",
+      url: "https://github.com/mahmoudotaku",
+      icon: SiGithub,
+      color: "bg-gray-800",
+      label: "GitHub"
     },
     {
       name: "X",
