@@ -6,7 +6,9 @@ import {
   SiInstagram, 
   SiX, 
   SiFacebook, 
-  SiGithub 
+  SiGithub,
+  SiYoutube,
+  SiDiscord
 } from "react-icons/si";
 import { Bot, Sparkles, Code, GraduationCap } from "lucide-react";
 import { Link } from "wouter";
@@ -23,14 +25,14 @@ export default function Home() {
     {
       name: "Discord", 
       url: "https://discord.com/users/mahmoudotaku24",
-      icon: SiFacebook,
+      icon: SiDiscord,
       color: "bg-purple-500",
       label: "Discord"
     },
     {
       name: "YouTube",
       url: "https://youtube.com/@mahmoudotaku24", 
-      icon: SiInstagram,
+      icon: SiYoutube,
       color: "bg-red-500",
       label: "YouTube Channel"
     },
