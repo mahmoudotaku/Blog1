@@ -96,7 +96,7 @@ export default function Home() {
                         Mahmoud Hossam
                       </h1>
                       <p className="text-gray-400 text-sm leading-relaxed max-w-md">
-                        Who is Mahmoud Mahmoud? He is a high school student
+                        Who is Mahmoud ? He is a high school student
                       </p>
                     </div>
                   </div>
