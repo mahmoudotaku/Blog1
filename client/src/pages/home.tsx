@@ -84,11 +84,11 @@ export default function Home() {
           {/* Profile Card - Horizontal Layout */}
           <Card className="profile-card rounded-2xl overflow-hidden bg-gray-900/90 backdrop-blur-lg border border-gray-800/50">
             <CardContent className="p-8">
-              <div className="flex items-center gap-8">
+              <div className="flex flex-col md:flex-row md:items-center gap-8">
                 
-                {/* Left Side - Profile Info */}
+                {/* Profile Info - Top on mobile, Left on desktop */}
                 <div className="flex-1">
-                  <div className="flex items-center gap-6 mb-4">
+                  <div className="flex flex-col sm:flex-row items-center sm:items-center gap-6 mb-6 md:mb-4 text-center sm:text-left">
                     {/* Profile Image */}
                     <div className="w-20 h-20 rounded-full overflow-hidden ring-2 ring-gray-600 flex-shrink-0">
                       <img 
@@ -111,8 +111,8 @@ export default function Home() {
                   </div>
                 </div>
 
-                {/* Right Side - Social Buttons */}
-                <div className="flex flex-col gap-3 min-w-[200px]">
+                {/* Social Buttons - Bottom on mobile, Right on desktop */}
+                <div className="flex flex-col gap-3 w-full md:min-w-[200px] md:w-auto">
                   {socialLinks.map((social, index) => {
                     const IconComponent = social.icon;
                     return (
