@@ -92,9 +92,6 @@ export default function Home() {
                     
                     {/* Name and Info */}
                     <div>
-                      <p className="text-xs text-gray-400 uppercase tracking-wider mb-1">
-                        ALIQUAM LOREM
-                      </p>
                       <h1 className="text-3xl font-bold text-white mb-3" data-testid="text-name">
                         Mahmoud Hossam
                       </h1>
