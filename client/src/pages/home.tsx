@@ -18,28 +18,28 @@ export default function Home() {
       url: "https://www.linkedin.com/in/mahmoudhossam24",
       icon: SiLinkedin,
       color: "bg-blue-500",
-      label: "Gravida posuere"
+      label: "LinkedIn Profile"
     },
     {
       name: "Discord", 
       url: "https://discord.com/users/mahmoudotaku24",
       icon: SiFacebook,
       color: "bg-purple-500",
-      label: "Mattis urna amet"
+      label: "Discord"
     },
     {
       name: "YouTube",
       url: "https://youtube.com/@mahmoudotaku24", 
       icon: SiInstagram,
       color: "bg-red-500",
-      label: "Arcu lorem"
+      label: "YouTube Channel"
     },
     {
       name: "X",
       url: "https://x.com/Mahmoud_Otaku24",
       icon: SiX,
       color: "bg-gray-700",
-      label: "Laoreet vulputat"
+      label: "X (Twitter)"
     }
   ];
 
