@@ -15,7 +15,7 @@ export default function Home() {
   const socialLinks = [
     {
       name: "LinkedIn",
-      url: "https://www.linkedin.com/in/محمود-الباشا-7a6a15319/",
+      url: "https://www.linkedin.com/in/mahmoudhossam24",
       icon: SiLinkedin,
       color: "gradient-linkedin",
       label: "LinkedIn Profile"
