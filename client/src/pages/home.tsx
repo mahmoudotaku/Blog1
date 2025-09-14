@@ -30,6 +30,20 @@ export default function Home() {
       label: "GitHub"
     },
     {
+      name: "Facebook",
+      url: "https://www.facebook.com/profile.php?id=61554155240416",
+      icon: SiFacebook,
+      color: "bg-blue-600",
+      label: "Facebook"
+    },
+    {
+      name: "Instagram",
+      url: "https://www.instagram.com/mahmoudotaku24/",
+      icon: SiInstagram,
+      color: "bg-pink-500",
+      label: "Instagram"
+    },
+    {
       name: "X",
       url: "https://x.com/Mahmoud_Otaku24",
       icon: SiX,
